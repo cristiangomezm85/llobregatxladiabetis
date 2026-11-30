@@ -29,5 +29,6 @@ hospitalet-x-la-diabetes: donantes 2/2 · comentarios 1/1 · textos 199
 llobregat-x-la-diabetes: donantes 20/20 · comentarios 7/8 · textos 272
 ⚠️  llobregat-x-la-diabetes: la página dice 8 comentarios pero se leyeron 7
 llobregat-x-la-diabetis-190-kms-corriendo-por-la-diabetes-tipo-1: donantes 0/0 · comentarios 0/? · textos 187
-llobregat-per-la-diabetes: donantes 1/1 · comentarios 0/? · textos 186
+llobregat-per-la-diabetes: donantes 1/1 · comentarios 0/? · textos 184
+  ↳ llobregat-per-la-diabetes: marcado como finalizado
 ❌ No se pudo descargar https://www.migranodearena.org/reto/un-vehiculo-para-afa-palencia (HTTP 404)
