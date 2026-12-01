@@ -10,8 +10,10 @@
   directory = "netlify/functions"
   node_bundler = "esbuild"
 
-[functions."public-stats-refresh"]
-  schedule = "*/5 * * * *"
+# Repte tancat (inscripcions i donatius tancats): ja no cal refrescar el snapshot cada 5 min.
+# Programació desactivada per estalviar crèdits de Netlify. Per reactivar-la:
+#   [functions."public-stats-refresh"]
+#   schedule = "*/5 * * * *"
 
 [[headers]]
   for = "/*"
