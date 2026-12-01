@@ -1,8 +1,9 @@
 name: Actualizar retos MGA
 
 on:
-  schedule:
-    - cron: '*/15 * * * *'  # cada 15 minutos
+  # Donatius tancats (31 oct. 2026): ja no cal l'execució automàtica cada 15 min.
+  # schedule:
+  #   - cron: '*/15 * * * *'
   workflow_dispatch:        # además, botón "Run workflow" manual en GitHub
 
 jobs:
