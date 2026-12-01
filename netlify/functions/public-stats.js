@@ -28,7 +28,9 @@ const { llistarOrdres, llegirSnapshot, desarSnapshot } = require('./lib/store');
 // public-stats-refresh cada 5 min; aquest endpoint només el serveix (ms).
 // Si no n'hi ha cap (o és massa vell), es calcula en directe com abans.
 const SNAPSHOT_CLAU = 'public-stats';
-const SNAPSHOT_MAX_EDAT_MS = 15 * 60 * 1000;
+// Repte tancat: les dades ja no canvien i la funció programada està desactivada, així que el
+// darrer snapshot es considera vàlid sempre (si no, cada visita recalcularia tot en directe).
+const SNAPSHOT_MAX_EDAT_MS = 10 * 365 * 24 * 60 * 60 * 1000;
 
 function json(statusCode, body) {
   return {
